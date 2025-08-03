@@ -1,0 +1,45 @@
+{
+  "name": "Ayush Vishwakarma",
+  "title": "Frontend Developer & Computer Science Student",
+  "email": "av6308151@gmail.com",
+  "phone": "+91-8882292019",
+  "location": "Ghaziabad, India",
+  "education": [
+    {
+      "institution": "Krishna Engineering College",
+      "degree": "B.Tech in Computer Science & Engineering",
+      "year": "2020 - 2024"
+    },
+    {
+      "institution": "Green Field Public School, Govindpuram",
+      "degree": "Intermediate (PCM)",
+      "year": "2019 - 2020"
+    }
+  ],
+  "skills": [
+    "HTML5", "CSS3", "JavaScript", "React.js", "Node.js", "MongoDB", "Git", "Bootstrap", "Responsive Design"
+  ],
+  "projects": [
+    {
+      "title": "Mobile Number Status Checker",
+      "description": "Web app to verify mobile number status (fraud, trusted, blacklisted) with Excel data integration using Node.js backend.",
+      "url": "https://github.com/ayush2462/Mobile.git"
+    },
+    {
+      "title": "School Management System",
+      "description": "Complete web-based system for managing school data, built using React and MySQL.",
+      "url": "https://glistening-gingersnap-7dec72.netlify.app"
+    },
+    {
+      "title": "Trilok Designs",
+      "description": "Interior design business website built with MERN stack for Home, Gallery, About, and Contact pages.",
+      "url": "https://trilokdesigns.com"
+    }
+  ],
+  "socials": {
+    "linkedin": "https://linkedin.com/in/ayushv2462",
+    "github": "https://github.com/ayush2462",
+    "website": "https://ayushv.me"
+  },
+  "summary": "Motivated and creative Frontend Developer with a passion for crafting engaging user interfaces. Adept in MERN stack, responsive web design, and building scalable web applications. Actively seeking opportunities to contribute to real-world projects and grow as a full stack developer."
+}
